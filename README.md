@@ -1,2 +1,3 @@
-# ultra-sports-analytics-q68r
-Automated issue comment bot repository
+# Ultra Sports Analytics Q68R
+
+Automated issue comment bot repository.
